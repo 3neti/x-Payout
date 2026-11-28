@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ed0609b281fa2ace169b4046688d0e2f",
+    "content-hash": "880396de0b6ae8893d43e0334e97e516",
     "packages": [
         {
             "name": "3neti/cash",
@@ -1721,16 +1721,16 @@
         },
         {
             "name": "3neti/x-change",
-            "version": "v1.12.13",
+            "version": "v1.12.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/3neti/x-change.git",
-                "reference": "d3001a0cd02a5b1dc531f5b03d597e3528f2aec8"
+                "reference": "fab1e302ac62688592abb29b1919216d86cc5a0a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/3neti/x-change/zipball/d3001a0cd02a5b1dc531f5b03d597e3528f2aec8",
-                "reference": "d3001a0cd02a5b1dc531f5b03d597e3528f2aec8",
+                "url": "https://api.github.com/repos/3neti/x-change/zipball/fab1e302ac62688592abb29b1919216d86cc5a0a",
+                "reference": "fab1e302ac62688592abb29b1919216d86cc5a0a",
                 "shasum": ""
             },
             "require": {
@@ -1835,9 +1835,9 @@
             "description": "X-Change API-first financial product platform for onboarding, wallet, pricing, Pay Code issuance, and redemption workflows.",
             "support": {
                 "issues": "https://github.com/3neti/x-change/issues",
-                "source": "https://github.com/3neti/x-change/tree/v1.12.13"
+                "source": "https://github.com/3neti/x-change/tree/v1.12.14"
             },
-            "time": "2026-11-28T11:40:58+00:00"
+            "time": "2026-11-28T14:49:53+00:00"
         },
         {
             "name": "3neti/x-commerce",
