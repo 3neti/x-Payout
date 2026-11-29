@@ -121,6 +121,7 @@ import CockpitDistributionWorkspacePageController from './CockpitDistributionWor
 import CockpitPayCodeEvidenceController from './CockpitPayCodeEvidenceController'
 import CockpitPayCodeEngineeringPreviewController from './CockpitPayCodeEngineeringPreviewController'
 import CockpitPayCodeCollectionAttemptController from './CockpitPayCodeCollectionAttemptController'
+import CockpitPayCodePaymentAttemptCheckController from './CockpitPayCodePaymentAttemptCheckController'
 import CockpitPayCodePaymentTransactionsController from './CockpitPayCodePaymentTransactionsController'
 import CockpitPaymentRecoveryReportsController from './CockpitPaymentRecoveryReportsController'
 import CockpitValueFlowPayoutRecoveryController from './CockpitValueFlowPayoutRecoveryController'
@@ -252,6 +253,7 @@ const Cockpit = {
     CockpitPayCodeEvidenceController: Object.assign(CockpitPayCodeEvidenceController, CockpitPayCodeEvidenceController),
     CockpitPayCodeEngineeringPreviewController: Object.assign(CockpitPayCodeEngineeringPreviewController, CockpitPayCodeEngineeringPreviewController),
     CockpitPayCodeCollectionAttemptController: Object.assign(CockpitPayCodeCollectionAttemptController, CockpitPayCodeCollectionAttemptController),
+    CockpitPayCodePaymentAttemptCheckController: Object.assign(CockpitPayCodePaymentAttemptCheckController, CockpitPayCodePaymentAttemptCheckController),
     CockpitPayCodePaymentTransactionsController: Object.assign(CockpitPayCodePaymentTransactionsController, CockpitPayCodePaymentTransactionsController),
     CockpitPaymentRecoveryReportsController: Object.assign(CockpitPaymentRecoveryReportsController, CockpitPaymentRecoveryReportsController),
     CockpitValueFlowPayoutRecoveryController: Object.assign(CockpitValueFlowPayoutRecoveryController, CockpitValueFlowPayoutRecoveryController),
