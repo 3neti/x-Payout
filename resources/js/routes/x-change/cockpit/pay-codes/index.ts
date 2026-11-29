@@ -3,6 +3,7 @@ import stamp from './stamp'
 import evidence from './evidence'
 import engineeringPreview from './engineering-preview'
 import collectionAttempts from './collection-attempts'
+import paymentAttempts from './payment-attempts'
 import paymentTransactions from './payment-transactions'
 import paymentRecoveryReports from './payment-recovery-reports'
 import valueFlowPayouts from './value-flow-payouts'
@@ -294,6 +295,7 @@ const payCodes = {
     evidence: Object.assign(evidence, evidence),
     engineeringPreview: Object.assign(engineeringPreview, engineeringPreview),
     collectionAttempts: Object.assign(collectionAttempts, collectionAttempts),
+    paymentAttempts: Object.assign(paymentAttempts, paymentAttempts),
     paymentTransactions: Object.assign(paymentTransactions, paymentTransactions),
     paymentRecoveryReports: Object.assign(paymentRecoveryReports, paymentRecoveryReports),
     valueFlowPayouts: Object.assign(valueFlowPayouts, valueFlowPayouts),
