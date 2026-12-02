@@ -12,6 +12,7 @@ import CockpitDashboardPageController from './CockpitDashboardPageController'
 import CockpitDocumentationPageController from './CockpitDocumentationPageController'
 import CockpitCommercialOfferingPageController from './CockpitCommercialOfferingPageController'
 import CockpitPartnerApiPageController from './CockpitPartnerApiPageController'
+import CockpitWebhookConnectionController from './CockpitWebhookConnectionController'
 import CockpitAccountLifecycleController from './CockpitAccountLifecycleController'
 import OwnerPartnerApiClientController from './OwnerPartnerApiClientController'
 import CockpitProvisioningPageController from './CockpitProvisioningPageController'
@@ -144,6 +145,7 @@ const Cockpit = {
     CockpitDocumentationPageController: Object.assign(CockpitDocumentationPageController, CockpitDocumentationPageController),
     CockpitCommercialOfferingPageController: Object.assign(CockpitCommercialOfferingPageController, CockpitCommercialOfferingPageController),
     CockpitPartnerApiPageController: Object.assign(CockpitPartnerApiPageController, CockpitPartnerApiPageController),
+    CockpitWebhookConnectionController: Object.assign(CockpitWebhookConnectionController, CockpitWebhookConnectionController),
     CockpitAccountLifecycleController: Object.assign(CockpitAccountLifecycleController, CockpitAccountLifecycleController),
     OwnerPartnerApiClientController: Object.assign(OwnerPartnerApiClientController, OwnerPartnerApiClientController),
     CockpitProvisioningPageController: Object.assign(CockpitProvisioningPageController, CockpitProvisioningPageController),

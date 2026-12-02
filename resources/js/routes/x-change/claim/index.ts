@@ -1,4 +1,5 @@
 import { queryParams, type RouteQueryOptions, type RouteDefinition, type RouteFormDefinition, applyUrlDefaults } from './../../../wayfinder'
+import artwork from './artwork'
 import documents from './documents'
 import start864adb from './start'
 import settlementReview from './settlement-review'
@@ -928,6 +929,7 @@ approval.form = approvalForm
 
 const claim = {
     shareCard: Object.assign(shareCard, shareCard),
+    artwork: Object.assign(artwork, artwork),
     documents: Object.assign(documents, documents),
     start: Object.assign(start, start864adb),
     show: Object.assign(show, show),

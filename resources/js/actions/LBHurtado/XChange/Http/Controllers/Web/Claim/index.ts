@@ -1,4 +1,5 @@
 import ClaimShareCardController from './ClaimShareCardController'
+import ClaimStampArtworkController from './ClaimStampArtworkController'
 import ClaimApprovalPageController from './ClaimApprovalPageController'
 import DemonstrationPolicySummaryController from './DemonstrationPolicySummaryController'
 import ClaimStartController from './ClaimStartController'
@@ -14,6 +15,7 @@ import ClaimApprovalOtpController from './ClaimApprovalOtpController'
 
 const Claim = {
     ClaimShareCardController: Object.assign(ClaimShareCardController, ClaimShareCardController),
+    ClaimStampArtworkController: Object.assign(ClaimStampArtworkController, ClaimStampArtworkController),
     ClaimApprovalPageController: Object.assign(ClaimApprovalPageController, ClaimApprovalPageController),
     DemonstrationPolicySummaryController: Object.assign(DemonstrationPolicySummaryController, DemonstrationPolicySummaryController),
     ClaimStartController: Object.assign(ClaimStartController, ClaimStartController),
