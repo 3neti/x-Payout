@@ -1,7 +1,7 @@
 import { queryParams, type RouteQueryOptions, type RouteDefinition, type RouteFormDefinition, applyUrlDefaults } from './../../../../../../../wayfinder'
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::show
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:30
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:32
 * @route '/x/auto-generate/funding-orders/{order}'
 */
 const show48d5046c60e4fa106860b4a5ea8cb53a = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -16,7 +16,7 @@ show48d5046c60e4fa106860b4a5ea8cb53a.definition = {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::show
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:30
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:32
 * @route '/x/auto-generate/funding-orders/{order}'
 */
 show48d5046c60e4fa106860b4a5ea8cb53a.url = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions) => {
@@ -49,7 +49,7 @@ show48d5046c60e4fa106860b4a5ea8cb53a.url = (args: { order: string | number | { r
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::show
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:30
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:32
 * @route '/x/auto-generate/funding-orders/{order}'
 */
 show48d5046c60e4fa106860b4a5ea8cb53a.get = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -59,7 +59,7 @@ show48d5046c60e4fa106860b4a5ea8cb53a.get = (args: { order: string | number | { r
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::show
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:30
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:32
 * @route '/x/auto-generate/funding-orders/{order}'
 */
 show48d5046c60e4fa106860b4a5ea8cb53a.head = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -69,7 +69,7 @@ show48d5046c60e4fa106860b4a5ea8cb53a.head = (args: { order: string | number | { 
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::show
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:30
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:32
 * @route '/x/auto-generate/funding-orders/{order}'
 */
 const show48d5046c60e4fa106860b4a5ea8cb53aForm = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -79,7 +79,7 @@ const show48d5046c60e4fa106860b4a5ea8cb53aForm = (args: { order: string | number
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::show
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:30
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:32
 * @route '/x/auto-generate/funding-orders/{order}'
 */
 show48d5046c60e4fa106860b4a5ea8cb53aForm.get = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -89,7 +89,7 @@ show48d5046c60e4fa106860b4a5ea8cb53aForm.get = (args: { order: string | number |
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::show
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:30
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:32
 * @route '/x/auto-generate/funding-orders/{order}'
 */
 show48d5046c60e4fa106860b4a5ea8cb53aForm.head = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -105,7 +105,7 @@ show48d5046c60e4fa106860b4a5ea8cb53aForm.head = (args: { order: string | number 
 show48d5046c60e4fa106860b4a5ea8cb53a.form = show48d5046c60e4fa106860b4a5ea8cb53aForm
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::show
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:30
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:32
 * @route '/x/cockpit/quick-generate/funding-orders/{order}'
 */
 const show3c01ce014878ec161391c56f75fd1b8c = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -120,7 +120,7 @@ show3c01ce014878ec161391c56f75fd1b8c.definition = {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::show
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:30
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:32
 * @route '/x/cockpit/quick-generate/funding-orders/{order}'
 */
 show3c01ce014878ec161391c56f75fd1b8c.url = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions) => {
@@ -153,7 +153,7 @@ show3c01ce014878ec161391c56f75fd1b8c.url = (args: { order: string | number | { r
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::show
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:30
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:32
 * @route '/x/cockpit/quick-generate/funding-orders/{order}'
 */
 show3c01ce014878ec161391c56f75fd1b8c.get = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -163,7 +163,7 @@ show3c01ce014878ec161391c56f75fd1b8c.get = (args: { order: string | number | { r
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::show
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:30
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:32
 * @route '/x/cockpit/quick-generate/funding-orders/{order}'
 */
 show3c01ce014878ec161391c56f75fd1b8c.head = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -173,7 +173,7 @@ show3c01ce014878ec161391c56f75fd1b8c.head = (args: { order: string | number | { 
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::show
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:30
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:32
 * @route '/x/cockpit/quick-generate/funding-orders/{order}'
 */
 const show3c01ce014878ec161391c56f75fd1b8cForm = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -183,7 +183,7 @@ const show3c01ce014878ec161391c56f75fd1b8cForm = (args: { order: string | number
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::show
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:30
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:32
 * @route '/x/cockpit/quick-generate/funding-orders/{order}'
 */
 show3c01ce014878ec161391c56f75fd1b8cForm.get = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -193,7 +193,7 @@ show3c01ce014878ec161391c56f75fd1b8cForm.get = (args: { order: string | number |
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::show
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:30
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:32
 * @route '/x/cockpit/quick-generate/funding-orders/{order}'
 */
 show3c01ce014878ec161391c56f75fd1b8cForm.head = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -220,7 +220,7 @@ export const show = {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::acknowledge
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:40
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:42
 * @route '/x/auto-generate/funding-orders/{order}/acknowledge'
 */
 const acknowledge7bfa4e6ac09de92326b101aa4c436cba = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -235,7 +235,7 @@ acknowledge7bfa4e6ac09de92326b101aa4c436cba.definition = {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::acknowledge
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:40
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:42
 * @route '/x/auto-generate/funding-orders/{order}/acknowledge'
 */
 acknowledge7bfa4e6ac09de92326b101aa4c436cba.url = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions) => {
@@ -268,7 +268,7 @@ acknowledge7bfa4e6ac09de92326b101aa4c436cba.url = (args: { order: string | numbe
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::acknowledge
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:40
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:42
 * @route '/x/auto-generate/funding-orders/{order}/acknowledge'
 */
 acknowledge7bfa4e6ac09de92326b101aa4c436cba.post = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -278,7 +278,7 @@ acknowledge7bfa4e6ac09de92326b101aa4c436cba.post = (args: { order: string | numb
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::acknowledge
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:40
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:42
 * @route '/x/auto-generate/funding-orders/{order}/acknowledge'
 */
 const acknowledge7bfa4e6ac09de92326b101aa4c436cbaForm = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -288,7 +288,7 @@ const acknowledge7bfa4e6ac09de92326b101aa4c436cbaForm = (args: { order: string |
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::acknowledge
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:40
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:42
 * @route '/x/auto-generate/funding-orders/{order}/acknowledge'
 */
 acknowledge7bfa4e6ac09de92326b101aa4c436cbaForm.post = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -299,7 +299,7 @@ acknowledge7bfa4e6ac09de92326b101aa4c436cbaForm.post = (args: { order: string | 
 acknowledge7bfa4e6ac09de92326b101aa4c436cba.form = acknowledge7bfa4e6ac09de92326b101aa4c436cbaForm
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::acknowledge
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:40
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:42
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/acknowledge'
 */
 const acknowledgea4f6b11afdc0d4dd7af69ee599918db9 = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -314,7 +314,7 @@ acknowledgea4f6b11afdc0d4dd7af69ee599918db9.definition = {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::acknowledge
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:40
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:42
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/acknowledge'
 */
 acknowledgea4f6b11afdc0d4dd7af69ee599918db9.url = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions) => {
@@ -347,7 +347,7 @@ acknowledgea4f6b11afdc0d4dd7af69ee599918db9.url = (args: { order: string | numbe
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::acknowledge
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:40
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:42
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/acknowledge'
 */
 acknowledgea4f6b11afdc0d4dd7af69ee599918db9.post = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -357,7 +357,7 @@ acknowledgea4f6b11afdc0d4dd7af69ee599918db9.post = (args: { order: string | numb
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::acknowledge
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:40
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:42
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/acknowledge'
 */
 const acknowledgea4f6b11afdc0d4dd7af69ee599918db9Form = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -367,7 +367,7 @@ const acknowledgea4f6b11afdc0d4dd7af69ee599918db9Form = (args: { order: string |
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::acknowledge
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:40
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:42
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/acknowledge'
 */
 acknowledgea4f6b11afdc0d4dd7af69ee599918db9Form.post = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -389,7 +389,7 @@ export const acknowledge = {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::verifyAutomatically
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:76
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:78
 * @route '/x/auto-generate/funding-orders/{order}/verification'
 */
 const verifyAutomatically581e859aa532a6cc049f8a95c27a00bd = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -404,7 +404,7 @@ verifyAutomatically581e859aa532a6cc049f8a95c27a00bd.definition = {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::verifyAutomatically
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:76
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:78
 * @route '/x/auto-generate/funding-orders/{order}/verification'
 */
 verifyAutomatically581e859aa532a6cc049f8a95c27a00bd.url = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions) => {
@@ -437,7 +437,7 @@ verifyAutomatically581e859aa532a6cc049f8a95c27a00bd.url = (args: { order: string
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::verifyAutomatically
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:76
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:78
 * @route '/x/auto-generate/funding-orders/{order}/verification'
 */
 verifyAutomatically581e859aa532a6cc049f8a95c27a00bd.post = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -447,7 +447,7 @@ verifyAutomatically581e859aa532a6cc049f8a95c27a00bd.post = (args: { order: strin
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::verifyAutomatically
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:76
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:78
 * @route '/x/auto-generate/funding-orders/{order}/verification'
 */
 const verifyAutomatically581e859aa532a6cc049f8a95c27a00bdForm = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -457,7 +457,7 @@ const verifyAutomatically581e859aa532a6cc049f8a95c27a00bdForm = (args: { order: 
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::verifyAutomatically
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:76
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:78
 * @route '/x/auto-generate/funding-orders/{order}/verification'
 */
 verifyAutomatically581e859aa532a6cc049f8a95c27a00bdForm.post = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -468,7 +468,7 @@ verifyAutomatically581e859aa532a6cc049f8a95c27a00bdForm.post = (args: { order: s
 verifyAutomatically581e859aa532a6cc049f8a95c27a00bd.form = verifyAutomatically581e859aa532a6cc049f8a95c27a00bdForm
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::verifyAutomatically
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:76
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:78
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/verification'
 */
 const verifyAutomatically7177cb8729c397e2e52890d04c28672a = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -483,7 +483,7 @@ verifyAutomatically7177cb8729c397e2e52890d04c28672a.definition = {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::verifyAutomatically
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:76
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:78
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/verification'
 */
 verifyAutomatically7177cb8729c397e2e52890d04c28672a.url = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions) => {
@@ -516,7 +516,7 @@ verifyAutomatically7177cb8729c397e2e52890d04c28672a.url = (args: { order: string
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::verifyAutomatically
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:76
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:78
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/verification'
 */
 verifyAutomatically7177cb8729c397e2e52890d04c28672a.post = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -526,7 +526,7 @@ verifyAutomatically7177cb8729c397e2e52890d04c28672a.post = (args: { order: strin
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::verifyAutomatically
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:76
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:78
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/verification'
 */
 const verifyAutomatically7177cb8729c397e2e52890d04c28672aForm = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -536,7 +536,7 @@ const verifyAutomatically7177cb8729c397e2e52890d04c28672aForm = (args: { order: 
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::verifyAutomatically
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:76
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:78
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/verification'
 */
 verifyAutomatically7177cb8729c397e2e52890d04c28672aForm.post = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -558,7 +558,7 @@ export const verifyAutomatically = {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryIssuance
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:130
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:132
 * @route '/x/auto-generate/funding-orders/{order}/retry-issuance'
 */
 const retryIssuance2927d4f153608c0b128beefe547706e3 = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -573,7 +573,7 @@ retryIssuance2927d4f153608c0b128beefe547706e3.definition = {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryIssuance
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:130
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:132
 * @route '/x/auto-generate/funding-orders/{order}/retry-issuance'
 */
 retryIssuance2927d4f153608c0b128beefe547706e3.url = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions) => {
@@ -606,7 +606,7 @@ retryIssuance2927d4f153608c0b128beefe547706e3.url = (args: { order: string | num
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryIssuance
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:130
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:132
 * @route '/x/auto-generate/funding-orders/{order}/retry-issuance'
 */
 retryIssuance2927d4f153608c0b128beefe547706e3.post = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -616,7 +616,7 @@ retryIssuance2927d4f153608c0b128beefe547706e3.post = (args: { order: string | nu
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryIssuance
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:130
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:132
 * @route '/x/auto-generate/funding-orders/{order}/retry-issuance'
 */
 const retryIssuance2927d4f153608c0b128beefe547706e3Form = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -626,7 +626,7 @@ const retryIssuance2927d4f153608c0b128beefe547706e3Form = (args: { order: string
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryIssuance
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:130
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:132
 * @route '/x/auto-generate/funding-orders/{order}/retry-issuance'
 */
 retryIssuance2927d4f153608c0b128beefe547706e3Form.post = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -637,7 +637,7 @@ retryIssuance2927d4f153608c0b128beefe547706e3Form.post = (args: { order: string 
 retryIssuance2927d4f153608c0b128beefe547706e3.form = retryIssuance2927d4f153608c0b128beefe547706e3Form
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryIssuance
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:130
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:132
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/retry-issuance'
 */
 const retryIssuance624fdd7886df2e50cff8ba142a1b58f7 = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -652,7 +652,7 @@ retryIssuance624fdd7886df2e50cff8ba142a1b58f7.definition = {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryIssuance
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:130
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:132
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/retry-issuance'
 */
 retryIssuance624fdd7886df2e50cff8ba142a1b58f7.url = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions) => {
@@ -685,7 +685,7 @@ retryIssuance624fdd7886df2e50cff8ba142a1b58f7.url = (args: { order: string | num
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryIssuance
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:130
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:132
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/retry-issuance'
 */
 retryIssuance624fdd7886df2e50cff8ba142a1b58f7.post = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'post'> => ({
@@ -695,7 +695,7 @@ retryIssuance624fdd7886df2e50cff8ba142a1b58f7.post = (args: { order: string | nu
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryIssuance
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:130
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:132
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/retry-issuance'
 */
 const retryIssuance624fdd7886df2e50cff8ba142a1b58f7Form = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -705,7 +705,7 @@ const retryIssuance624fdd7886df2e50cff8ba142a1b58f7Form = (args: { order: string
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryIssuance
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:130
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:132
 * @route '/x/cockpit/quick-generate/funding-orders/{order}/retry-issuance'
 */
 retryIssuance624fdd7886df2e50cff8ba142a1b58f7Form.post = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -727,7 +727,7 @@ export const retryIssuance = {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::cancel
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:149
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:181
 * @route '/x/auto-generate/funding-orders/{order}'
 */
 const cancel48d5046c60e4fa106860b4a5ea8cb53a = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'delete'> => ({
@@ -742,7 +742,7 @@ cancel48d5046c60e4fa106860b4a5ea8cb53a.definition = {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::cancel
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:149
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:181
 * @route '/x/auto-generate/funding-orders/{order}'
 */
 cancel48d5046c60e4fa106860b4a5ea8cb53a.url = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions) => {
@@ -775,7 +775,7 @@ cancel48d5046c60e4fa106860b4a5ea8cb53a.url = (args: { order: string | number | {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::cancel
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:149
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:181
 * @route '/x/auto-generate/funding-orders/{order}'
 */
 cancel48d5046c60e4fa106860b4a5ea8cb53a.delete = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'delete'> => ({
@@ -785,7 +785,7 @@ cancel48d5046c60e4fa106860b4a5ea8cb53a.delete = (args: { order: string | number 
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::cancel
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:149
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:181
 * @route '/x/auto-generate/funding-orders/{order}'
 */
 const cancel48d5046c60e4fa106860b4a5ea8cb53aForm = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -800,7 +800,7 @@ const cancel48d5046c60e4fa106860b4a5ea8cb53aForm = (args: { order: string | numb
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::cancel
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:149
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:181
 * @route '/x/auto-generate/funding-orders/{order}'
 */
 cancel48d5046c60e4fa106860b4a5ea8cb53aForm.delete = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -816,7 +816,7 @@ cancel48d5046c60e4fa106860b4a5ea8cb53aForm.delete = (args: { order: string | num
 cancel48d5046c60e4fa106860b4a5ea8cb53a.form = cancel48d5046c60e4fa106860b4a5ea8cb53aForm
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::cancel
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:149
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:181
 * @route '/x/cockpit/quick-generate/funding-orders/{order}'
 */
 const cancel3c01ce014878ec161391c56f75fd1b8c = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'delete'> => ({
@@ -831,7 +831,7 @@ cancel3c01ce014878ec161391c56f75fd1b8c.definition = {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::cancel
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:149
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:181
 * @route '/x/cockpit/quick-generate/funding-orders/{order}'
 */
 cancel3c01ce014878ec161391c56f75fd1b8c.url = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions) => {
@@ -864,7 +864,7 @@ cancel3c01ce014878ec161391c56f75fd1b8c.url = (args: { order: string | number | {
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::cancel
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:149
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:181
 * @route '/x/cockpit/quick-generate/funding-orders/{order}'
 */
 cancel3c01ce014878ec161391c56f75fd1b8c.delete = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'delete'> => ({
@@ -874,7 +874,7 @@ cancel3c01ce014878ec161391c56f75fd1b8c.delete = (args: { order: string | number 
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::cancel
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:149
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:181
 * @route '/x/cockpit/quick-generate/funding-orders/{order}'
 */
 const cancel3c01ce014878ec161391c56f75fd1b8cForm = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -889,7 +889,7 @@ const cancel3c01ce014878ec161391c56f75fd1b8cForm = (args: { order: string | numb
 
 /**
 * @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::cancel
-* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:149
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:181
 * @route '/x/cockpit/quick-generate/funding-orders/{order}'
 */
 cancel3c01ce014878ec161391c56f75fd1b8cForm.delete = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
@@ -914,6 +914,86 @@ export const cancel = {
     '/x/cockpit/quick-generate/funding-orders/{order}': cancel3c01ce014878ec161391c56f75fd1b8c,
 }
 
-const CockpitOnDemandIssuanceFundingOrderController = { show, acknowledge, verifyAutomatically, retryIssuance, cancel }
+/**
+* @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryFundingInstructions
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:151
+* @route '/x/cockpit/quick-generate/funding-orders/{order}/retry-funding-instructions'
+*/
+export const retryFundingInstructions = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'post'> => ({
+    url: retryFundingInstructions.url(args, options),
+    method: 'post',
+})
+
+retryFundingInstructions.definition = {
+    methods: ["post"],
+    url: '/x/cockpit/quick-generate/funding-orders/{order}/retry-funding-instructions',
+} satisfies RouteDefinition<["post"]>
+
+/**
+* @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryFundingInstructions
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:151
+* @route '/x/cockpit/quick-generate/funding-orders/{order}/retry-funding-instructions'
+*/
+retryFundingInstructions.url = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions) => {
+    if (typeof args === 'string' || typeof args === 'number') {
+        args = { order: args }
+    }
+
+    if (typeof args === 'object' && !Array.isArray(args) && 'reference' in args) {
+        args = { order: args.reference }
+    }
+
+    if (Array.isArray(args)) {
+        args = {
+            order: args[0],
+        }
+    }
+
+    args = applyUrlDefaults(args)
+
+    const parsedArgs = {
+        order: typeof args.order === 'object'
+        ? args.order.reference
+        : args.order,
+    }
+
+    return retryFundingInstructions.definition.url
+            .replace('{order}', parsedArgs.order.toString())
+            .replace(/\/+$/, '') + queryParams(options)
+}
+
+/**
+* @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryFundingInstructions
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:151
+* @route '/x/cockpit/quick-generate/funding-orders/{order}/retry-funding-instructions'
+*/
+retryFundingInstructions.post = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteDefinition<'post'> => ({
+    url: retryFundingInstructions.url(args, options),
+    method: 'post',
+})
+
+/**
+* @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryFundingInstructions
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:151
+* @route '/x/cockpit/quick-generate/funding-orders/{order}/retry-funding-instructions'
+*/
+const retryFundingInstructionsForm = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
+    action: retryFundingInstructions.url(args, options),
+    method: 'post',
+})
+
+/**
+* @see \LBHurtado\XChange\Http\Controllers\Web\Cockpit\CockpitOnDemandIssuanceFundingOrderController::retryFundingInstructions
+* @see vendor/3neti/x-change/src/Http/Controllers/Web/Cockpit/CockpitOnDemandIssuanceFundingOrderController.php:151
+* @route '/x/cockpit/quick-generate/funding-orders/{order}/retry-funding-instructions'
+*/
+retryFundingInstructionsForm.post = (args: { order: string | number | { reference: string | number } } | [order: string | number | { reference: string | number } ] | string | number | { reference: string | number }, options?: RouteQueryOptions): RouteFormDefinition<'post'> => ({
+    action: retryFundingInstructions.url(args, options),
+    method: 'post',
+})
+
+retryFundingInstructions.form = retryFundingInstructionsForm
+
+const CockpitOnDemandIssuanceFundingOrderController = { show, acknowledge, verifyAutomatically, retryIssuance, cancel, retryFundingInstructions }
 
 export default CockpitOnDemandIssuanceFundingOrderController

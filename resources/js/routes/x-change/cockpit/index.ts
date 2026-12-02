@@ -4,6 +4,7 @@ import storedValueCollections from './stored-value-collections'
 import operationsEconomics4f7082 from './operations-economics'
 import commercial from './commercial'
 import apiPartners from './api-partners'
+import integrations from './integrations'
 import accountLifecycle from './account-lifecycle'
 import ownerApiClients from './owner-api-clients'
 import provisioning from './provisioning'
@@ -434,6 +435,7 @@ const cockpit = {
     documentation: Object.assign(documentation, documentation),
     commercial: Object.assign(commercial, commercial),
     apiPartners: Object.assign(apiPartners, apiPartners),
+    integrations: Object.assign(integrations, integrations),
     accountLifecycle: Object.assign(accountLifecycle, accountLifecycle),
     ownerApiClients: Object.assign(ownerApiClients, ownerApiClients),
     provisioning: Object.assign(provisioning, provisioning),
