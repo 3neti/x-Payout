@@ -91,7 +91,7 @@ case "$op" in
     [[ -f "$state/cache" ]] && printf '%s\n' '[{"id":"cache-one","name":"example-payments-host-production"}]' || printf '%s\n' '[]'
     ;;
   background-process:list)
-    [[ -f "$state/worker" ]] && printf '%s\n' '[{"id":"worker-one","command":"php artisan queue:work"}]' || printf '%s\n' '[]'
+    [[ -f "$state/worker" ]] && printf '%s\n' '[{"id":"worker-one","command":"php artisan queue:work","type":"worker","processes":1,"queue":"x-change-issuance","connection":"redis"}]' || printf '%s\n' '[]'
     ;;
   background-process:get)
     if [[ -f "$state/worker-updated" ]]; then
@@ -157,7 +157,9 @@ case "$op" in
     ;;
   command:get)
     remote_command="$(cat "$state/last-command")"
-    if [[ "$remote_command" == *"commissioning:status"* ]]; then
+    if [[ "$remote_command" == *"issuance_funding.on_demand.queue"* ]]; then
+      printf '%s\n' '{"status":"command.success","exitCode":0,"output":"{\"connection\":\"redis\",\"on_demand\":\"x-change-issuance\",\"reserve\":\"x-change-issuance\"}"}'
+    elif [[ "$remote_command" == *"commissioning:status"* ]]; then
       if [[ -f "$state/commissioned" ]]; then
         printf '%s\n' '{"status":"command.success","exitCode":0,"output":"{\"operational\":true}"}'
       else

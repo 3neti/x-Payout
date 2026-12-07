@@ -2,8 +2,10 @@
 
 use App\Deployment\Cloud\LaravelCloudAdapterException;
 use App\Deployment\Cloud\LaravelCloudClient;
+use App\Deployment\Cloud\LaravelCloudIssuanceQueueCoverage;
 use App\Deployment\Cloud\LaravelCloudManagedSecretTransport;
 use App\Deployment\Cloud\LaravelCloudResourceDiscovery;
+use App\Deployment\Controller\ContinuousDeploymentException;
 use App\Deployment\Support\CommandExecutor;
 use App\Deployment\Support\CommandResult;
 
@@ -198,4 +200,43 @@ it('pipes secret values to the official Cloud commands and never places them in 
         ->and($executor->calls[3]['input'])->toBe('private-rotate-value')
         ->and($executor->calls[2]['command'])->toContain('secret:create', '--name=CREATED', '--json', '-n')
         ->and($executor->calls[3]['command'])->toContain('secret:update', 'secret-existing', '--force');
+});
+
+it('requires coverage of each configured issuance queue on the deployed connection', function (): void {
+    $runtime = ['connection' => 'redis', 'on_demand' => 'issuance', 'reserve' => 'reserve'];
+    $executor = fakeCloudExecutor([
+        'instance:list' => [
+            ['id' => 'app'],
+            ['id' => 'workers'],
+        ],
+        'background-process:list' => fn (array $command): array => $command[2] === 'app'
+            ? [['type' => 'worker', 'processes' => 1, 'queue' => 'funding, issuance', 'connection' => 'redis']]
+            : [['type' => 'worker', 'processes' => 1, 'queue' => 'reserve']],
+    ]);
+    $coverage = new LaravelCloudIssuanceQueueCoverage(new LaravelCloudClient($executor));
+
+    expect($coverage->check('env-one', $runtime))->toBe([
+        'connection' => 'redis',
+        'queues' => ['issuance', 'reserve'],
+    ]);
+});
+
+it('fails coverage for the funding-only incident, wrong connections and paused workers', function (): void {
+    $executor = fakeCloudExecutor([
+        'instance:list' => [['id' => 'app'], ['id' => 'paused', 'paused' => true]],
+        'background-process:list' => [
+            ['type' => 'worker', 'processes' => 1, 'queue' => 'x-change-funding', 'connection' => 'redis'],
+            ['type' => 'worker', 'processes' => 1, 'queue' => 'x-change-issuance', 'connection' => 'database'],
+            ['type' => 'worker', 'processes' => 0, 'queue' => 'x-change-issuance', 'connection' => 'redis'],
+        ],
+    ]);
+    $coverage = new LaravelCloudIssuanceQueueCoverage(new LaravelCloudClient($executor));
+
+    expect(fn () => $coverage->check('env-one', [
+        'connection' => 'redis',
+        'on_demand' => 'x-change-issuance',
+        'reserve' => 'x-change-issuance',
+    ]))->toThrow(ContinuousDeploymentException::class, 'missing on [redis] for [x-change-issuance]');
+    expect(fn () => $coverage->check('env-one', []))
+        ->toThrow(ContinuousDeploymentException::class, 'Could not determine');
 });

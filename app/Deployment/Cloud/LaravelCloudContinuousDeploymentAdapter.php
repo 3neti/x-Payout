@@ -59,7 +59,7 @@ final readonly class LaravelCloudContinuousDeploymentAdapter implements Continuo
             DeploymentPhase::Secrets => $this->secrets($compiled, $state, $authority),
             DeploymentPhase::Runtime => $this->runtime($compiled, $state),
             DeploymentPhase::Deploy => $this->deploy($compiled, $state),
-            DeploymentPhase::PreCommission => $this->remote($state, 'php artisan x-change:doctor --pre-commission --strict --json'),
+            DeploymentPhase::PreCommission => $this->precommission($state),
             DeploymentPhase::Commission => $this->commission($compiled, $state),
             DeploymentPhase::Domain => $this->domain($compiled, $state),
             DeploymentPhase::Verify => $this->verify($state),
@@ -336,11 +336,18 @@ final readonly class LaravelCloudContinuousDeploymentAdapter implements Continuo
             return ['last_deployment_id' => $recoveredDeploymentId];
         }
 
+        $environmentId = $this->resource($state, 'environment_id');
+        $environment = $this->cloud->json('environment:get', [$environmentId, '--fields=buildCommand,deployCommand']);
+        $buildCommand = $environment['buildCommand'] ?? null;
+        $deployCommand = $environment['deployCommand'] ?? null;
+
         $this->cloud->json('environment:update', [
-            $this->resource($state, 'environment_id'),
+            $environmentId,
             '--branch='.$compiled['profile']['release']['cloud_source_branch'],
-            '--build-command=composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader',
-            '--deploy-command=php artisan migrate --force',
+            ...(! is_string($buildCommand) || trim($buildCommand) === ''
+                ? ['--build-command=composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader']
+                : []),
+            ...(! is_string($deployCommand) || trim($deployCommand) === '' ? ['--deploy-command=php artisan migrate --force'] : []),
             '--force',
         ]);
         $result = $this->commands->run([
@@ -642,10 +649,44 @@ final readonly class LaravelCloudContinuousDeploymentAdapter implements Continuo
 
     /**
      * @param  array<string, mixed>  $state
+     */
+    private function verifyIssuanceQueueCoverage(array $state): void
+    {
+        $code = <<<'PHP'
+require 'vendor/autoload.php';
+$app = require 'bootstrap/app.php';
+$app->make(\Illuminate\Contracts\Console\Kernel::class)->bootstrap();
+echo json_encode([
+    'connection' => config('queue.default'),
+    'on_demand' => config('x-change.issuance_funding.on_demand.queue', 'x-change-issuance'),
+    'reserve' => config('x-change.reserve_transfer.queue', 'x-change-issuance'),
+], JSON_THROW_ON_ERROR);
+PHP;
+        $runtime = $this->remotePayload($state, 'php -r '.escapeshellarg($code), true);
+        $coverage = (new LaravelCloudIssuanceQueueCoverage($this->cloud))
+            ->check($this->resource($state, 'environment_id'), $runtime);
+
+        $this->evidence->record('issuance_queue_coverage', $coverage);
+    }
+
+    /**
+     * @param  array<string, mixed>  $state
+     * @return array<string, mixed>
+     */
+    private function precommission(array $state): array
+    {
+        $this->verifyIssuanceQueueCoverage($state);
+
+        return $this->remote($state, 'php artisan x-change:doctor --pre-commission --strict --json');
+    }
+
+    /**
+     * @param  array<string, mixed>  $state
      * @return array<string, mixed>
      */
     private function verify(array $state): array
     {
+        $this->verifyIssuanceQueueCoverage($state);
         $strict = $this->remotePayload($state, 'php artisan x-change:doctor --strict --json', true);
         $mcp = $this->remotePayload($state, 'php artisan x-mcp:doctor --json', true);
         $this->evidence->record('strict_doctor', $this->doctorSummary($strict));
