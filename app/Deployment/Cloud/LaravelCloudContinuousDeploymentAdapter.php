@@ -336,11 +336,18 @@ final readonly class LaravelCloudContinuousDeploymentAdapter implements Continuo
             return ['last_deployment_id' => $recoveredDeploymentId];
         }
 
+        $environmentId = $this->resource($state, 'environment_id');
+        $environment = $this->cloud->json('environment:get', [$environmentId, '--fields=buildCommand,deployCommand']);
+        $buildCommand = $environment['buildCommand'] ?? null;
+        $deployCommand = $environment['deployCommand'] ?? null;
+
         $this->cloud->json('environment:update', [
-            $this->resource($state, 'environment_id'),
+            $environmentId,
             '--branch='.$compiled['profile']['release']['cloud_source_branch'],
-            '--build-command=composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader',
-            '--deploy-command=php artisan migrate --force',
+            ...(! is_string($buildCommand) || trim($buildCommand) === ''
+                ? ['--build-command=composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader']
+                : []),
+            ...(! is_string($deployCommand) || trim($deployCommand) === '' ? ['--deploy-command=php artisan migrate --force'] : []),
             '--force',
         ]);
         $result = $this->commands->run([
