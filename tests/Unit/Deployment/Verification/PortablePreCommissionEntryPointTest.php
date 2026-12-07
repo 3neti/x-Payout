@@ -60,12 +60,22 @@ case "$operation" in
   instance:list) printf '%s\n' '[{"id":"instance-one","isDefault":true}]' ;;
   database-cluster:list) printf '%s\n' '[{"id":"cluster-one","schemas":[{"id":"database-one"}]}]' ;;
   cache:list) printf '%s\n' '[{"id":"cache-one"}]' ;;
-  background-process:list) printf '%s\n' '[{"id":"worker-one","command":"php artisan queue:work"}]' ;;
+  background-process:list) printf '%s\n' '[{"id":"worker-one","command":"php artisan queue:work","type":"worker","processes":1,"queue":"x-change-issuance","connection":"redis"}]' ;;
   domain:list) printf '%s\n' '[{"id":"domain-one","name":"payout.example.com"}]' ;;
   environment-secret:list) printf '%s\n' "${FAKE_ATTACHED_SECRETS}" ;;
   deployment:list) printf '%s\n' "${FAKE_DEPLOYMENTS}" ;;
-  command:run) printf '%s\n' '{"command_id":"command-one","status":"command.running"}' ;;
-  command:get) printf '%s\n' '{"status":"command.success","exitCode":0,"output":"{\"success\":true,\"passed\":27,\"failed\":0}"}' ;;
+  command:run)
+    id=command-one
+    [[ "$*" == *"issuance_funding.on_demand.queue"* ]] && id=queue-config
+    printf '{"command_id":"%s","status":"command.running"}\n' "$id"
+    ;;
+  command:get)
+    if [[ "$1" == queue-config ]]; then
+      printf '%s\n' '{"status":"command.success","exitCode":0,"output":"{\"connection\":\"redis\",\"on_demand\":\"x-change-issuance\",\"reserve\":\"x-change-issuance\"}"}'
+    else
+      printf '%s\n' '{"status":"command.success","exitCode":0,"output":"{\"success\":true,\"passed\":27,\"failed\":0}"}'
+    fi
+    ;;
   *) printf 'unexpected mutating or unknown Cloud operation: %s\n' "$operation" >&2; exit 92 ;;
 esac
 BASH);
