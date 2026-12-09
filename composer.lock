@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "df0a513a11c7314d6b9077813d1eef54",
+    "content-hash": "7d94851ca9a54bd3690605f9e22a9ba0",
     "packages": [
         {
             "name": "3neti/cash",
@@ -1707,16 +1707,16 @@
         },
         {
             "name": "3neti/x-api-jetinno",
-            "version": "v0.2.2",
+            "version": "v0.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/3neti/x-api-jetinno.git",
-                "reference": "a5763b85d05db6c31204faa0d12f0f6a1f69e792"
+                "reference": "4b92af1418676ce7f1ee624575e759bdbee40fe7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/3neti/x-api-jetinno/zipball/a5763b85d05db6c31204faa0d12f0f6a1f69e792",
-                "reference": "a5763b85d05db6c31204faa0d12f0f6a1f69e792",
+                "url": "https://api.github.com/repos/3neti/x-api-jetinno/zipball/4b92af1418676ce7f1ee624575e759bdbee40fe7",
+                "reference": "4b92af1418676ce7f1ee624575e759bdbee40fe7",
                 "shasum": ""
             },
             "require": {
@@ -1750,9 +1750,9 @@
             "description": "Jetinno protocol driver for x-api",
             "support": {
                 "issues": "https://github.com/3neti/x-api-jetinno/issues",
-                "source": "https://github.com/3neti/x-api-jetinno/tree/v0.2.2"
+                "source": "https://github.com/3neti/x-api-jetinno/tree/v0.2.3"
             },
-            "time": "2026-12-09T07:40:33+00:00"
+            "time": "2026-12-09T22:53:30+00:00"
         },
         {
             "name": "3neti/x-campaign",
@@ -1818,16 +1818,16 @@
         },
         {
             "name": "3neti/x-change",
-            "version": "v1.12.35",
+            "version": "v1.12.36",
             "source": {
                 "type": "git",
                 "url": "https://github.com/3neti/x-change.git",
-                "reference": "be0b9cc46b4efe22a0afc2fea2cf4856e67b817d"
+                "reference": "901c29649bb81e7d8037b1acfe9c1d91e23b95e7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/3neti/x-change/zipball/be0b9cc46b4efe22a0afc2fea2cf4856e67b817d",
-                "reference": "be0b9cc46b4efe22a0afc2fea2cf4856e67b817d",
+                "url": "https://api.github.com/repos/3neti/x-change/zipball/901c29649bb81e7d8037b1acfe9c1d91e23b95e7",
+                "reference": "901c29649bb81e7d8037b1acfe9c1d91e23b95e7",
                 "shasum": ""
             },
             "require": {
@@ -1938,9 +1938,9 @@
             "description": "X-Change API-first financial product platform for onboarding, wallet, pricing, Pay Code issuance, and redemption workflows.",
             "support": {
                 "issues": "https://github.com/3neti/x-change/issues",
-                "source": "https://github.com/3neti/x-change/tree/v1.12.35"
+                "source": "https://github.com/3neti/x-change/tree/v1.12.36"
             },
-            "time": "2026-12-09T08:24:28+00:00"
+            "time": "2026-12-09T14:37:49+00:00"
         },
         {
             "name": "3neti/x-commerce",
