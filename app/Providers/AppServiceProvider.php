@@ -66,8 +66,8 @@ class AppServiceProvider extends ServiceProvider
                 && is_string($code) && $code !== ''
                 && $voucher?->exists === true
                 && $voucher->code === $code
-                && $voucher->owner_type === $user->getMorphClass()
-                && (string) $voucher->owner_id === (string) $user->getKey()
+                && $voucher->getAttribute('owner_type') === $user->getMorphClass()
+                && (string) $voucher->getAttribute('owner_id') === (string) $user->getKey()
                 && data_get($voucher->metadata, 'instructions.execution.schema') === 'voucher.execution.v2'
                 && data_get($voucher->metadata, 'instructions.execution.settlement.driver') === 'philhealth-bst'
                 && is_array(data_get($voucher->metadata, 'instructions.execution.events.review'));
