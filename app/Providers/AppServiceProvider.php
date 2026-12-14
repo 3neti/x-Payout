@@ -58,14 +58,11 @@ class AppServiceProvider extends ServiceProvider
     {
         Gate::define('x-change.settlement.verify-amount', static function (User $user, ?Voucher $voucher = null): bool {
             $reviewerId = config('settlement_pilot.reviewer_user_id');
-            $code = config('settlement_pilot.voucher_code');
 
             return $user->exists
                 && is_int($reviewerId) && $reviewerId > 0
                 && (int) $user->getKey() === $reviewerId
-                && is_string($code) && $code !== ''
                 && $voucher?->exists === true
-                && $voucher->code === $code
                 && $voucher->getAttribute('owner_type') === $user->getMorphClass()
                 && (string) $voucher->getAttribute('owner_id') === (string) $user->getKey()
                 && data_get($voucher->metadata, 'instructions.execution.schema') === 'voucher.execution.v2'
