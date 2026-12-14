@@ -2,6 +2,7 @@
 
 namespace App\Providers;
 
+use App\Models\User;
 use Carbon\CarbonImmutable;
 use Illuminate\Support\Facades\Date;
 use Illuminate\Support\Facades\DB;
@@ -9,6 +10,7 @@ use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\URL;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Validation\Rules\Password;
+use LBHurtado\Voucher\Models\Voucher;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -30,6 +32,7 @@ class AppServiceProvider extends ServiceProvider
     {
         $this->configurePaymentNotifications();
         $this->configureStoredValueCollectors();
+        $this->configureSettlementPilotReviewer();
         $this->configureDefaults();
     }
 
@@ -49,6 +52,26 @@ class AppServiceProvider extends ServiceProvider
             $operatorIds,
             true,
         ));
+    }
+
+    protected function configureSettlementPilotReviewer(): void
+    {
+        Gate::define('x-change.settlement.verify-amount', static function (User $user, ?Voucher $voucher = null): bool {
+            $reviewerId = config('settlement_pilot.reviewer_user_id');
+            $code = config('settlement_pilot.voucher_code');
+
+            return $user->exists
+                && is_int($reviewerId) && $reviewerId > 0
+                && (int) $user->getKey() === $reviewerId
+                && is_string($code) && $code !== ''
+                && $voucher?->exists === true
+                && $voucher->code === $code
+                && $voucher->owner_type === $user->getMorphClass()
+                && (string) $voucher->owner_id === (string) $user->getKey()
+                && data_get($voucher->metadata, 'instructions.execution.schema') === 'voucher.execution.v2'
+                && data_get($voucher->metadata, 'instructions.execution.settlement.driver') === 'philhealth-bst'
+                && is_array(data_get($voucher->metadata, 'instructions.execution.events.review'));
+        });
     }
 
     /**
