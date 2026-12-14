@@ -4,7 +4,7 @@ use App\Models\User;
 use Illuminate\Support\Facades\Gate;
 use LBHurtado\Voucher\Models\Voucher;
 
-it('authorizes only the configured owner on their commissioned BST pilot voucher', function (): void {
+it('authorizes only the configured owner on eligible BST pilot vouchers they own', function (): void {
     $reviewer = User::factory()->make();
     $reviewer->setRawAttributes(['id' => 73], true);
     $reviewer->exists = true;
@@ -26,15 +26,14 @@ it('authorizes only the configured owner on their commissioned BST pilot voucher
 
     $ability = 'x-change.settlement.verify-amount';
     $gate = Gate::forUser($reviewer);
-    config()->set('settlement_pilot.reviewer_user_id', $reviewer->getKey());
-    config()->set('settlement_pilot.voucher_code', '');
+    config()->set('settlement_pilot.reviewer_user_id', false);
     expect($gate->allows($ability, $voucher))->toBeFalse();
 
-    config()->set('settlement_pilot.voucher_code', 'DEMO');
+    config()->set('settlement_pilot.reviewer_user_id', $reviewer->getKey());
     expect($gate->allows($ability, $voucher))->toBeTrue()
         ->and($gate->allows($ability))->toBeFalse()
         ->and(Gate::forUser($other)->allows($ability, $voucher))->toBeFalse()
-        ->and($gate->allows($ability, (clone $voucher)->forceFill(['code' => 'NEXT'])))->toBeFalse()
+        ->and($gate->allows($ability, (clone $voucher)->forceFill(['code' => 'NEXT'])))->toBeTrue()
         ->and($gate->allows($ability, (clone $voucher)->forceFill(['owner_id' => $other->getKey()])))->toBeFalse()
         ->and($gate->allows($ability, (clone $voucher)->forceFill(['metadata' => []])))->toBeFalse();
 });
