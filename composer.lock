@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "87f834cbf72509732c7f68574dd8c5d7",
+    "content-hash": "307b706d457c7d9eed5ef6f674b9162d",
     "packages": [
         {
             "name": "3neti/cash",
@@ -1818,16 +1818,16 @@
         },
         {
             "name": "3neti/x-change",
-            "version": "v1.12.51",
+            "version": "v1.12.52",
             "source": {
                 "type": "git",
                 "url": "https://github.com/3neti/x-change.git",
-                "reference": "c282ace63d6d82ff6b404a4cbb389e57a3416a0d"
+                "reference": "e0ae8c14edd8de77bbb85c76b69049152134b222"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/3neti/x-change/zipball/c282ace63d6d82ff6b404a4cbb389e57a3416a0d",
-                "reference": "c282ace63d6d82ff6b404a4cbb389e57a3416a0d",
+                "url": "https://api.github.com/repos/3neti/x-change/zipball/e0ae8c14edd8de77bbb85c76b69049152134b222",
+                "reference": "e0ae8c14edd8de77bbb85c76b69049152134b222",
                 "shasum": ""
             },
             "require": {
@@ -1858,6 +1858,8 @@
                 "3neti/x-affiliation": "^0.1.1",
                 "3neti/x-api": "0.1.4",
                 "3neti/x-campaign": "^1.1.4",
+                "3neti/x-cockpit": "0.1.0",
+                "3neti/x-cockpit-default": "0.1.0",
                 "3neti/x-commerce": "^1.5",
                 "3neti/x-feedback": "^1.1.4",
                 "3neti/x-journal": "^1.1",
@@ -1938,9 +1940,93 @@
             "description": "X-Change API-first financial product platform for onboarding, wallet, pricing, Pay Code issuance, and redemption workflows.",
             "support": {
                 "issues": "https://github.com/3neti/x-change/issues",
-                "source": "https://github.com/3neti/x-change/tree/v1.12.51"
+                "source": "https://github.com/3neti/x-change/tree/v1.12.52"
             },
-            "time": "2026-12-16T11:58:25+00:00"
+            "time": "2026-12-16T14:34:41+00:00"
+        },
+        {
+            "name": "3neti/x-cockpit",
+            "version": "v0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/3neti/x-cockpit.git",
+                "reference": "f340237ba5a7b93e01b1691fe2d0ab1fa52a5f4e"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/3neti/x-cockpit/zipball/f340237ba5a7b93e01b1691fe2d0ab1fa52a5f4e",
+                "reference": "f340237ba5a7b93e01b1691fe2d0ab1fa52a5f4e",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/support": "^12.0 || ^13.0",
+                "php": "^8.4"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "LBHurtado\\XCockpit\\CockpitServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "LBHurtado\\XCockpit\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "proprietary"
+            ],
+            "description": "Theme registration and publishing for the Cockpit shell.",
+            "support": {
+                "issues": "https://github.com/3neti/x-cockpit/issues",
+                "source": "https://github.com/3neti/x-cockpit/tree/v0.1.0"
+            },
+            "time": "2026-12-16T09:11:06+00:00"
+        },
+        {
+            "name": "3neti/x-cockpit-default",
+            "version": "v0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/3neti/x-cockpit-default.git",
+                "reference": "63b7d8514bf667436412289792c7bf351925661c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/3neti/x-cockpit-default/zipball/63b7d8514bf667436412289792c7bf351925661c",
+                "reference": "63b7d8514bf667436412289792c7bf351925661c",
+                "shasum": ""
+            },
+            "require": {
+                "3neti/x-cockpit": "0.1.0",
+                "php": "^8.4"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "LBHurtado\\XCockpitDefault\\DefaultCockpitThemeServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "LBHurtado\\XCockpitDefault\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "proprietary"
+            ],
+            "description": "The standard Cockpit shell.",
+            "support": {
+                "issues": "https://github.com/3neti/x-cockpit-default/issues",
+                "source": "https://github.com/3neti/x-cockpit-default/tree/v0.1.0"
+            },
+            "time": "2026-12-16T12:10:28+00:00"
         },
         {
             "name": "3neti/x-commerce",
