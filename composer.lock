@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "305945343645e654d20d28ab78976446",
+    "content-hash": "db1cb20f9d55d8770a0dab173ce7aa00",
     "packages": [
         {
             "name": "3neti/cash",
@@ -1486,16 +1486,16 @@
         },
         {
             "name": "3neti/wallet",
-            "version": "v2.1.2",
+            "version": "v2.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/3neti/wallet.git",
-                "reference": "a6f90c1211425f3331a81ad2415becac8c1425b5"
+                "reference": "e681db0c3dc68220f406b583a7eb1cb91edb10fc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/3neti/wallet/zipball/a6f90c1211425f3331a81ad2415becac8c1425b5",
-                "reference": "a6f90c1211425f3331a81ad2415becac8c1425b5",
+                "url": "https://api.github.com/repos/3neti/wallet/zipball/e681db0c3dc68220f406b583a7eb1cb91edb10fc",
+                "reference": "e681db0c3dc68220f406b583a7eb1cb91edb10fc",
                 "shasum": ""
             },
             "require": {
@@ -1537,9 +1537,10 @@
             "description": "Custom wallet for X-Change",
             "support": {
                 "issues": "https://github.com/3neti/wallet/issues",
-                "source": "https://github.com/3neti/wallet/tree/v2.1.2"
+                "source": "https://github.com/3neti/wallet/tree/v2.2.0"
             },
-            "time": "2026-12-06T11:13:58+00:00"
+            "time": "2026-12-24T07:44:14+00:00",
+            "published-time": "2026-12-24T07:45:20+00:00"
         },
         {
             "name": "3neti/x-action",
@@ -1818,16 +1819,16 @@
         },
         {
             "name": "3neti/x-change",
-            "version": "v1.12.80",
+            "version": "v1.12.81",
             "source": {
                 "type": "git",
                 "url": "https://github.com/3neti/x-change.git",
-                "reference": "f22a991ad45bb9103457da0a487be5e2cbfb9978"
+                "reference": "79b926919415797c9c05ca9bc71ac3f47c376b2b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/3neti/x-change/zipball/f22a991ad45bb9103457da0a487be5e2cbfb9978",
-                "reference": "f22a991ad45bb9103457da0a487be5e2cbfb9978",
+                "url": "https://api.github.com/repos/3neti/x-change/zipball/79b926919415797c9c05ca9bc71ac3f47c376b2b",
+                "reference": "79b926919415797c9c05ca9bc71ac3f47c376b2b",
                 "shasum": ""
             },
             "require": {
@@ -1853,7 +1854,7 @@
                 "3neti/settlement-envelope-aui": "^1.1",
                 "3neti/settlement-envelope-philhealth": "^1.2",
                 "3neti/voucher": "^1.6.1",
-                "3neti/wallet": "^2.1.2",
+                "3neti/wallet": "^2.2.0",
                 "3neti/x-action": "^1.0",
                 "3neti/x-affiliation": "^0.1.1",
                 "3neti/x-api": "0.1.4",
@@ -1940,9 +1941,10 @@
             "description": "X-Change API-first financial product platform for onboarding, wallet, pricing, Pay Code issuance, and redemption workflows.",
             "support": {
                 "issues": "https://github.com/3neti/x-change/issues",
-                "source": "https://github.com/3neti/x-change/tree/v1.12.80"
+                "source": "https://github.com/3neti/x-change/tree/v1.12.81"
             },
-            "time": "2026-12-24T04:31:28+00:00"
+            "time": "2026-12-24T11:08:49+00:00",
+            "published-time": "2026-12-24T12:14:40+00:00"
         },
         {
             "name": "3neti/x-cockpit",
@@ -19383,5 +19385,5 @@
         "php": "^8.4"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
