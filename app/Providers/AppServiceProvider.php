@@ -30,10 +30,43 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        $this->configureRevenueSweepObservation();
         $this->configurePaymentNotifications();
         $this->configureStoredValueCollectors();
         $this->configureSettlementPilotReviewer();
         $this->configureDefaults();
+    }
+
+    protected function configureRevenueSweepObservation(): void
+    {
+        $effectiveAt = config('revenue_sweep_observation.effective_at');
+        if (! is_string($effectiveAt) || trim($effectiveAt) === '') {
+            return;
+        }
+
+        $escrow = config('x-change.reserve_transfer.immediate_submission');
+        $source = (string) ($escrow['source_account'] ?? '');
+        $destination = (string) ($escrow['destination_account'] ?? '');
+        $pair = str_replace('-', '', $source.'>'.$destination);
+        if (hash('sha256', $pair) !== config('revenue_sweep_observation.account_pair_sha256')) {
+            return;
+        }
+
+        config()->set('x-change.commercial.automatic_revenue_sweep', [
+            'mode' => 'observe',
+            'version' => 'payout-0068-observe-v1',
+            'effective_at' => $effectiveAt,
+            'operator_reference' => 'payout:commissioning:0068-observe-20261225',
+            'per_sweep_minor' => 2500,
+            'daily_minor' => 10000,
+            'route' => [
+                'source_account' => $source,
+                'destination_account' => $destination,
+                'source_position' => 'position:system:netbank:netbank-dedicated-000068:php:product-revenue',
+                'held_position' => 'position:system:netbank:netbank-dedicated-000068:php:revenue-sweep-reserve',
+                'destination_position' => 'position:system:netbank:netbank-primary:php:product-revenue',
+            ],
+        ]);
     }
 
     /**
