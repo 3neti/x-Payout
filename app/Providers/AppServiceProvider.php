@@ -39,7 +39,9 @@ class AppServiceProvider extends ServiceProvider
 
     protected function configureRevenueSweepObservation(): void
     {
-        $effectiveAt = config('revenue_sweep_observation.effective_at');
+        $liveFrom = config('revenue_sweep_observation.live_from');
+        $live = is_string($liveFrom) && trim($liveFrom) !== '';
+        $effectiveAt = $live ? $liveFrom : config('revenue_sweep_observation.effective_at');
         if (! is_string($effectiveAt) || trim($effectiveAt) === '') {
             return;
         }
@@ -53,12 +55,12 @@ class AppServiceProvider extends ServiceProvider
         }
 
         config()->set('x-change.commercial.automatic_revenue_sweep', [
-            'mode' => 'observe',
-            'version' => 'payout-0068-observe-v1',
+            'mode' => $live ? 'active' : 'observe',
+            'version' => $live ? 'payout-0068-live-v1' : 'payout-0068-observe-v1',
             'effective_at' => $effectiveAt,
-            'operator_reference' => 'payout:commissioning:0068-observe-20261225',
-            'per_sweep_minor' => 2500,
-            'daily_minor' => 10000,
+            'operator_reference' => $live ? 'payout:commissioning:0068-live-20261225' : 'payout:commissioning:0068-observe-20261225',
+            'per_sweep_minor' => $live ? 10000 : 2500,
+            'daily_minor' => $live ? 50000 : 10000,
             'route' => [
                 'source_account' => $source,
                 'destination_account' => $destination,
