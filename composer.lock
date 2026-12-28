@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "022ca9fab7a201680725dc0aed35a9e1",
+    "content-hash": "68cded6f037fa24bea2001f3ad67a198",
     "packages": [
         {
             "name": "3neti/cash",
@@ -182,16 +182,16 @@
         },
         {
             "name": "3neti/emi-netbank",
-            "version": "v2.11.3",
+            "version": "v2.11.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/3neti/emi-netbank.git",
-                "reference": "107cd14639561de00020fabd11a18a0198644156"
+                "reference": "bf550458ab68316732e681a968a515b6890853b7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/3neti/emi-netbank/zipball/107cd14639561de00020fabd11a18a0198644156",
-                "reference": "107cd14639561de00020fabd11a18a0198644156",
+                "url": "https://api.github.com/repos/3neti/emi-netbank/zipball/bf550458ab68316732e681a968a515b6890853b7",
+                "reference": "bf550458ab68316732e681a968a515b6890853b7",
                 "shasum": ""
             },
             "require": {
@@ -245,9 +245,10 @@
             "description": "NetBank EMI provider adapter for emi-core",
             "support": {
                 "issues": "https://github.com/3neti/emi-netbank/issues",
-                "source": "https://github.com/3neti/emi-netbank/tree/v2.11.3"
+                "source": "https://github.com/3neti/emi-netbank/tree/v2.11.4"
             },
-            "time": "2026-12-23T07:23:38+00:00"
+            "time": "2026-12-28T13:44:13+00:00",
+            "published-time": "2026-12-28T13:45:11+00:00"
         },
         {
             "name": "3neti/emi-paynamics",
@@ -1819,23 +1820,23 @@
         },
         {
             "name": "3neti/x-change",
-            "version": "v1.12.87",
+            "version": "v1.12.88",
             "source": {
                 "type": "git",
                 "url": "https://github.com/3neti/x-change.git",
-                "reference": "c2b8439b1e58ed21a432d774c4e94b90467fe612"
+                "reference": "d4f16538e47e0113ca252d7ba33d6f259b668b74"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/3neti/x-change/zipball/c2b8439b1e58ed21a432d774c4e94b90467fe612",
-                "reference": "c2b8439b1e58ed21a432d774c4e94b90467fe612",
+                "url": "https://api.github.com/repos/3neti/x-change/zipball/d4f16538e47e0113ca252d7ba33d6f259b668b74",
+                "reference": "d4f16538e47e0113ca252d7ba33d6f259b668b74",
                 "shasum": ""
             },
             "require": {
                 "3neti/cash": "^1.3",
                 "3neti/contact": "^1.1",
                 "3neti/emi-core": "^2.7.0",
-                "3neti/emi-netbank": "^2.11.3",
+                "3neti/emi-netbank": "^2.11.4",
                 "3neti/emi-paynamics": "^2.2.0",
                 "3neti/form-flow": "^1.11.0",
                 "3neti/form-handler-document": "^1.0.1",
@@ -1941,10 +1942,10 @@
             "description": "X-Change API-first financial product platform for onboarding, wallet, pricing, Pay Code issuance, and redemption workflows.",
             "support": {
                 "issues": "https://github.com/3neti/x-change/issues",
-                "source": "https://github.com/3neti/x-change/tree/v1.12.87"
+                "source": "https://github.com/3neti/x-change/tree/v1.12.88"
             },
-            "time": "2026-12-28T11:48:11+00:00",
-            "published-time": "2026-12-28T12:38:19+00:00"
+            "time": "2026-12-28T15:31:02+00:00",
+            "published-time": "2026-12-28T22:58:07+00:00"
         },
         {
             "name": "3neti/x-cockpit",
