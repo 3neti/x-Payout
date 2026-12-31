@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3656a3b861697c681ff9a0395febcd63",
+    "content-hash": "5c9dc29509de2d24cf1a613ea4816728",
     "packages": [
         {
             "name": "3neti/cash",
@@ -183,16 +183,16 @@
         },
         {
             "name": "3neti/emi-netbank",
-            "version": "v2.12.1",
+            "version": "v2.12.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/3neti/emi-netbank.git",
-                "reference": "9b2501139d9685c62f56c9ee9e4dbb30d03b2c8d"
+                "reference": "b5bb1de1f698bf749aae5bbc82f9f56e8ec05a82"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/3neti/emi-netbank/zipball/9b2501139d9685c62f56c9ee9e4dbb30d03b2c8d",
-                "reference": "9b2501139d9685c62f56c9ee9e4dbb30d03b2c8d",
+                "url": "https://api.github.com/repos/3neti/emi-netbank/zipball/b5bb1de1f698bf749aae5bbc82f9f56e8ec05a82",
+                "reference": "b5bb1de1f698bf749aae5bbc82f9f56e8ec05a82",
                 "shasum": ""
             },
             "require": {
@@ -246,10 +246,10 @@
             "description": "NetBank EMI provider adapter for emi-core",
             "support": {
                 "issues": "https://github.com/3neti/emi-netbank/issues",
-                "source": "https://github.com/3neti/emi-netbank/tree/v2.12.1"
+                "source": "https://github.com/3neti/emi-netbank/tree/v2.12.2"
             },
-            "time": "2026-12-31T02:19:12+00:00",
-            "published-time": "2026-12-31T02:20:19+00:00"
+            "time": "2026-12-31T02:44:37+00:00",
+            "published-time": "2026-12-31T02:46:08+00:00"
         },
         {
             "name": "3neti/emi-paynamics",
@@ -1821,23 +1821,23 @@
         },
         {
             "name": "3neti/x-change",
-            "version": "v1.12.92",
+            "version": "v1.12.93",
             "source": {
                 "type": "git",
                 "url": "https://github.com/3neti/x-change.git",
-                "reference": "5a191009728825970c5eeb467dac1ffd0aa7284d"
+                "reference": "575e8d4bf85ab774d7dbbe5494dbe3d42c5aff71"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/3neti/x-change/zipball/5a191009728825970c5eeb467dac1ffd0aa7284d",
-                "reference": "5a191009728825970c5eeb467dac1ffd0aa7284d",
+                "url": "https://api.github.com/repos/3neti/x-change/zipball/575e8d4bf85ab774d7dbbe5494dbe3d42c5aff71",
+                "reference": "575e8d4bf85ab774d7dbbe5494dbe3d42c5aff71",
                 "shasum": ""
             },
             "require": {
                 "3neti/cash": "^1.3",
                 "3neti/contact": "^1.1",
                 "3neti/emi-core": "^2.8.0",
-                "3neti/emi-netbank": "^2.12.0",
+                "3neti/emi-netbank": "^2.12.2",
                 "3neti/emi-paynamics": "^2.2.0",
                 "3neti/form-flow": "^1.11.0",
                 "3neti/form-handler-document": "^1.0.1",
@@ -1908,18 +1908,18 @@
             ],
             "type": "library",
             "extra": {
+                "x-change": {
+                    "cloud-recipe": "resources/deployment/laravel-cloud.yaml",
+                    "deployment-guide": "docs/deployment/X_CHANGE_CLOUD_RECIPE.md",
+                    "adopt-command": "x-change:adopt"
+                },
+                "settlement-os": {
+                    "queue-manifest": "resources/settlement-os/queues.php"
+                },
                 "laravel": {
                     "providers": [
                         "LBHurtado\\XChange\\Providers\\XChangeServiceProvider"
                     ]
-                },
-                "x-change": {
-                    "cloud-recipe": "resources/deployment/laravel-cloud.yaml",
-                    "adopt-command": "x-change:adopt",
-                    "deployment-guide": "docs/deployment/X_CHANGE_CLOUD_RECIPE.md"
-                },
-                "settlement-os": {
-                    "queue-manifest": "resources/settlement-os/queues.php"
                 }
             },
             "autoload": {
@@ -1927,7 +1927,25 @@
                     "LBHurtado\\XChange\\": "src/"
                 }
             },
-            "notification-url": "https://packagist.org/downloads/",
+            "autoload-dev": {
+                "psr-4": {
+                    "LBHurtado\\XChange\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "php -d memory_limit=2G vendor/bin/pest"
+                ],
+                "test:unit": [
+                    "php -d memory_limit=2G vendor/bin/pest"
+                ],
+                "lifecycle:escrow-sandbox": [
+                    "APP_ENV=testing DB_CONNECTION=sqlite DB_DATABASE=:memory: CACHE_STORE=array QUEUE_CONNECTION=sync php vendor/bin/pest tests/Feature/Reserve/DurableReserveTransferTest.php --filter='isolated 0068' --compact"
+                ],
+                "test:coverage": [
+                    "php -d memory_limit=2G vendor/bin/pest --coverage"
+                ]
+            },
             "license": [
                 "MIT"
             ],
@@ -1941,12 +1959,7 @@
                 }
             ],
             "description": "X-Change API-first financial product platform for onboarding, wallet, pricing, Pay Code issuance, and redemption workflows.",
-            "support": {
-                "issues": "https://github.com/3neti/x-change/issues",
-                "source": "https://github.com/3neti/x-change/tree/v1.12.92"
-            },
-            "time": "2026-12-30T22:56:24+00:00",
-            "published-time": "2026-12-31T01:03:02+00:00"
+            "time": "2026-12-31T12:08:38+08:00"
         },
         {
             "name": "3neti/x-cockpit",
